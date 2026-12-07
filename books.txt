@@ -1,9 +1,0 @@
-Python
-HTML
-CSS
-JavaScript
-SQL
-Django
-React
-Redux
-Java
